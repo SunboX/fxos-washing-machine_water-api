@@ -3,6 +3,8 @@
 OpenData Water API
 ==================
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 Based on Data by OpenData Heilbronn (https://github.com/opendata-heilbronn/trinkwasser).
 
 Usage
